@@ -1,0 +1,7 @@
+/build/
+/dist/
+/nbproject/private/
+.env
+*.zip
+*respaldo*.sql
+safe_driving_equipo.sql
